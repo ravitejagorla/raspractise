@@ -1,7 +1,10 @@
-import express from 'express';
 import cors from 'cors';
+import dotenv from "dotenv";
+import express from 'express';
 import { dbConfig } from "./db/dbConfig.js";
 import { empRouter } from "./routing/empRouting.js";
+
+dotenv.config();
 
 export const app = express();
 await dbConfig();

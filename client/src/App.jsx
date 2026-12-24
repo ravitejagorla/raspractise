@@ -6,7 +6,7 @@ const Footer = lazy(() => import('./layout/footer/Footer').then(module => ({ def
 function App() {
   return (
     <Suspense fallback="Loading...">
-      <Header className="text-success" />
+      <Header />
       <main>
 
       </main>
