@@ -5,7 +5,6 @@ import { dbConfig } from "./db/dbConfig.js";
 import { empRouter } from "./routing/empRouting.js";
 
 dotenv.config();
-
 export const app = express();
 await dbConfig();
 app.use(cors())
